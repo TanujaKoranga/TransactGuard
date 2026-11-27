@@ -176,3 +176,13 @@ npm run dev
 > 1. In-memory pre-loaded ML models (Joblib singleton).
 > 2. Pre-calculated user behavioral profiles (avoiding expensive full-database scans on every request).
 > 3. SQLite Write-Ahead Logging (WAL) mode enabling concurrent asynchronous reads.
+
+
+
+
+## Project Status
+
+TransactGuard is an AI-powered transaction monitoring
+and fraud detection platform.
+The project includes real-time monitoring, behavioral
+analysis, machine learning models, and risk assessment.
